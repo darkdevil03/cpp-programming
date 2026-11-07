@@ -17,21 +17,21 @@ typedef struct Node {
 typedef struct {
     Node* head;
     int size;
-} MyLinkedList;
+} myLinkedList;
 
 
-MyLinkedList* myLinkedListCreate() {
-    MyLinkedList list* = (MyLinkedList*) malloc (sizeof(MyLinkedList));
+myLinkedList* myLinkedListCreate() {
+    myLinkedList* list = (myLinkedList*) malloc (sizeof(myLinkedList));
     list -> head = NULL;
     list -> size = 0;
     return obj;
 }
 
-int myLinkedListGet(MyLinkedList* obj, int index) {
+int myLinkedListGet(myLinkedList* obj, int index) {
     if(index < 0 || index >= obj -> size){
         return -1;
     }
-    Node temp* = obj -> head;
+    node* temp = obj -> head;
     int count = 1;
     while(temp != NULL){
         if(count == index){
@@ -40,26 +40,26 @@ int myLinkedListGet(MyLinkedList* obj, int index) {
         count++;
         temp = temp -> next;
     }
-    return -1
+    return -1;
 }
 
-void myLinkedListAddAtHead(MyLinkedList* obj, int val) {
-    Node newHead* = (Node *) malloc (sizeof(Node));
+void myLinkedListAddAtHead(myLinkedList* obj, int val) {
+    node* newHead = (node*) malloc (sizeof(node));
     newHead->val = val;
     newHead->next = obj -> head;
     obj -> head = newHead;
     obj->size++;
 }
 
-void myLinkedListAddAtTail(MyLinkedList* obj, int val) {
-    Node newNode* = (Node *) malloc (sizeof(Node));
+void myLinkedListAddAtTail(myLinkedList* obj, int val) {
+    node* newNode = (node*) malloc (sizeof(node));
     newNode -> val = val;
     newNode -> next = NULL;
 
     if (obj->size == 0) {
         obj->head = newNode;
     } else {
-        Node temp* = obj -> head;
+        node* temp = obj -> head;
         for(int i = 0; i < obj->size - 1; i++){
             temp = temp -> next;
         }
@@ -68,7 +68,7 @@ void myLinkedListAddAtTail(MyLinkedList* obj, int val) {
     obj->size++;
 }
 
-void myLinkedListAddAtIndex(MyLinkedList* obj, int index, int val) {
+void myLinkedListAddAtIndex(myLinkedList* obj, int index, int val) {
     if(val > obj->size){
         return;
     }
@@ -82,10 +82,10 @@ void myLinkedListAddAtIndex(MyLinkedList* obj, int index, int val) {
         return;
     }
 
-    Node temp* = (Node *) malloc (sizeof(Node));
+    node* temp = (node*) malloc (sizeof(node));
     temp -> val = val;
 
-    Node* cur = obj -> head;
+    node* cur = obj -> head;
 
     for(i= 0; i < index - 1 ;i++){
         cur = cur -> next;
@@ -96,11 +96,12 @@ void myLinkedListAddAtIndex(MyLinkedList* obj, int index, int val) {
     obj -> size++;
 }
 
-void myLinkedListDeleteAtIndex(MyLinkedList* obj, int index) {
+void myLinkedListDeleteAtIndex(myLinkedList* obj, int index) {
+
 
 }
 
-void myLinkedListFree(MyLinkedList* obj) {
+void myLinkedListFree(myLinkedList* obj) {
 
 }
 
