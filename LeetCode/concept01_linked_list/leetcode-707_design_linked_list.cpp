@@ -2,12 +2,16 @@
     LeetCode Question 707:
         https://leetcode.com/problems/design-linked-list
  */
+#include <stdlib.h>
+#include <iostream>
+
+using namespace std;
 
 // 1. Define the individual node structure
 typedef struct Node {
     int val;
     struct Node* next;
-} Node;
+} node;
 
 // 2. Define the main Linked List structure containing metadata
 typedef struct {
@@ -17,9 +21,9 @@ typedef struct {
 
 
 MyLinkedList* myLinkedListCreate() {
-    MyLinkedList node* = (MyLinkedList *) malloc (sizeof(MyLinkedList));
-    node -> head = NULL;
-    node -> size = 0;
+    MyLinkedList list* = (MyLinkedList*) malloc (sizeof(MyLinkedList));
+    list -> head = NULL;
+    list -> size = 0;
     return obj;
 }
 
