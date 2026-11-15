@@ -87,7 +87,7 @@ void myLinkedListAddAtIndex(myLinkedList* obj, int index, int val) {
 
     node* cur = obj -> head;
 
-    for(i= 0; i < index - 1 ;i++){
+    for(int i= 0; i < index - 1 ;i++){
         cur = cur -> next;
     }
     temp -> next = cur -> next;
@@ -102,7 +102,7 @@ void myLinkedListDeleteAtIndex(myLinkedList* obj, int index) {
 }
 
 void myLinkedListFree(myLinkedList* obj) {
-
+    obj -> head = NULL;
 }
 
 /**
