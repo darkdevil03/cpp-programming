@@ -38,16 +38,30 @@ void readWideLine() {
     std::wcout << L"You entered: " << input << L'\n';
 }
 
-int main() {
+int main(int argc, char* argv[]) {
+    if (argc > 1) {
+        const std::string mode = argv[1];
+        if (argc == 2 && mode == "wide-word") {
+            readWideInput();
+            return 0;
+        }
+        if (argc == 2 && mode == "wide-line") {
+            readWideLine();
+            return 0;
+        }
+
+        std::cerr << "Usage: Ex18_MultipleWaysToReadUserInput [wide-word|wide-line]\n";
+        return 1;
+    }
+
     char choice;
 
     do {
         std::cout << "\nChoose an input function:\n"
                   << "1. Read one word (std::cin)\n"
                   << "2. Read a full line (std::getline)\n"
-                  << "3. Read one wide word (std::wcin)\n"
-                  << "4. Read a full wide line\n"
                   << "0. Exit\n"
+                  << "Run with 'wide-word' or 'wide-line' for wide-character input.\n"
                   << "Your choice: ";
 
         if (!(std::cin >> choice)) {
@@ -64,17 +78,11 @@ int main() {
             case '2':
                 readLine();
                 break;
-            case '3':
-                readWideInput();
-                break;
-            case '4':
-                readWideLine();
-                break;
             case '0':
                 std::cout << "Exiting.\n";
                 break;
             default:
-                std::cout << "Invalid choice. Please choose 0 through 4.\n";
+                std::cout << "Invalid choice. Please choose 0 through 2.\n";
                 break;
         }
     } while (choice != '0');
