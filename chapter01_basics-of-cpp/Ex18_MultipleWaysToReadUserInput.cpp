@@ -1,4 +1,5 @@
 #include <iostream>
+#include <limits>
 #include <string>
 
 // std::string stores char units. Their text encoding depends on the environment;
@@ -38,12 +39,45 @@ void readWideLine() {
 }
 
 int main() {
-    // Uncomment one call at a time. std::cin and std::wcin share standard input,
-    // so avoid mixing narrow and wide input in the same input sequence.
-    // readWithExtraction();
-    // readLine();
-    // readWideInput();
-    readWideLine();
+    char choice;
+
+    do {
+        std::cout << "\nChoose an input function:\n"
+                  << "1. Read one word (std::cin)\n"
+                  << "2. Read a full line (std::getline)\n"
+                  << "3. Read one wide word (std::wcin)\n"
+                  << "4. Read a full wide line\n"
+                  << "0. Exit\n"
+                  << "Your choice: ";
+
+        if (!(std::cin >> choice)) {
+            break;
+        }
+
+        // Discard the rest of the menu line before the selected function reads input.
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
+        switch (choice) {
+            case '1':
+                readWithExtraction();
+                break;
+            case '2':
+                readLine();
+                break;
+            case '3':
+                readWideInput();
+                break;
+            case '4':
+                readWideLine();
+                break;
+            case '0':
+                std::cout << "Exiting.\n";
+                break;
+            default:
+                std::cout << "Invalid choice. Please choose 0 through 4.\n";
+                break;
+        }
+    } while (choice != '0');
 
     return 0;
 }
