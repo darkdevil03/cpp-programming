@@ -87,5 +87,5 @@ int main(int argc, char* argv[]) {
         }
     } while (choice != '0');
 
-    return 0;
+    return EXIT_SUCCESS;
 }
