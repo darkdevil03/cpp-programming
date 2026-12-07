@@ -13,7 +13,7 @@ file(GLOB_RECURSE CPP_FILES CONFIGURE_DEPENDS "*.cpp")
 list(FILTER CPP_FILES EXCLUDE REGEX "cmake-build-")
 
 # These online-judge submissions rely on LeetCode's ListNode definition and runner.
-list(FILTER CPP_FILES EXCLUDE REGEX "/LeetCode/concept01_linked_list/leetcode-(141|203|206|707|817|876|92)_.*\\.cpp$")
+list(FILTER CPP_FILES EXCLUDE REGEX "/cpp-leetcode-solutions/concept01_linked_list/leetcode-(141|203|206|707|817|876|92)_.*\\.cpp$")
 
 # 3. Loop through the safe files and create an executable for each
 foreach(FILE ${CPP_FILES})
