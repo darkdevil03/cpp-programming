@@ -14,13 +14,12 @@ using namespace std;
         [capture] (parameters) -> data_type { code }; // "-> data_type" is optional
  */
 
-
-
 // The below functions belongs to { 3. Passing Lambdas to Functions} concept
 
 void standardFunction(function<void()> func){
     func();
-    cout << "In this we use function (from the <functional> library : void standardFunction(function<void()> func) {func();}" << endl;
+    cout << "In this we use function (from the <functional> library :"
+            " void standardFunction(function<void()> func) {func();}" << endl;
 }
 
 // In case of void with auto we get error due strict validation of type of function library.
@@ -28,14 +27,15 @@ void standardFunction(function<void()> func){
 template <typename  CustomType> // Custom type using template
 void standardFunction2(CustomType printFunc) {
     cout << "String Parameter Passed : "<< printFunc << endl;
-    cout << "Using Standard Templates: template <typename  CustomType> \n \t \t \t  void standardFunction2(CustomType printFunc) { prinFunc; } " << endl;
+    cout << "Using Standard Templates: template <typename  CustomType> \n \t \t \t "
+            " void standardFunction2(CustomType printFunc) { prinFunc; } " << endl;
 }
 
 // main function
 int main() {
 
     // 1. Lambda without Parameters
-    // Here, message holds a lambda function that prints a message to the screen:
+    // Here, message holds a lambda function that prints a message to the screen.
 
     cout << "------------------------------------------" << endl;
     cout << "|       1. Lambda without Parameters     |" << endl;
@@ -47,7 +47,8 @@ int main() {
 
     messageVoid();
 
-    // For without parameter, we can simply use  auto messageString = {| []{code}; or []->type{code}; |}
+    // For without parameter, we can simply use
+    // auto messageString = {| []{code}; or []->type{code}; |}
     // As shown in below lambda function :
     auto messageString = [] {
         //return "Hello World!";
@@ -82,8 +83,10 @@ int main() {
     // 3. Passing Lambdas to functions
     /*
         We can also pass a lambda function as an argument to another function.
-        This is useful when we want to tell a function what to do, not just what data to use.
-        In the example below, we send a small lambda function with and without parameter to another function, which then runs it twice:
+        This is useful when we want to tell a function what to do,
+        not just what data to use. In the example below, we send a small
+        lambda function with and without parameter to another function,
+        which then runs it twice
      */
 
     cout << "------------------------------------------" << endl;
@@ -92,7 +95,9 @@ int main() {
 
     // Lambda without parameter
     auto message = [] {
-        cout << "Without Parameter : This message passed from lambda function to another standard function!" << endl;
+        cout << "Without Parameter : This message passed from "
+                "lambda function to another standard function!"
+        << endl;
     };
 
     standardFunction(message);
@@ -124,8 +129,8 @@ int main() {
     cout << "\n-------a) Capture by Value-------"<< endl;
     int x = 10;
     auto CaptureByValue = [x]() {
-        // x = 1; // We can't change the value of x due the clause make 'x' read-only in the lambda via capture.
-        // (Cannot assign to readonly type)
+        // x = 1; // We can't change the value of x due the clause make 'x' read-only
+        // in the lambda via capture.(Cannot assign to readonly type)
         cout << "Accessing the outside value using capture clause [] x "<< endl;
         cout << "Inside Lambda : At CaptureByValue method x = " << x;
     };
@@ -168,7 +173,8 @@ int main() {
 
 
     // 5. Using Lambdas in Loops
-    // We can define and use a lambda function inside a loop, which are great for quick actions:
+    // We can define and use a lambda function inside a loop,
+    // which are great for quick actions:
 
     cout << "------------------------------------------" << endl;
     cout << "|        5. Using Lambdas in Loops       |" << endl;
@@ -189,7 +195,9 @@ int main() {
 
 /*
     Regular Functions vs Lambda Functions
-        Both regular functions and lambda functions let We group code and run it later, but they are used in slightly different situations.
+        Both regular functions and lambda functions
+        let We group code and run it later,
+        but they are used in slightly different situations.
 
         Use a regular function when:
             We plan to reuse the function in multiple places
