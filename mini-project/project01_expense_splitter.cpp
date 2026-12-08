@@ -29,6 +29,10 @@ Excepted output layout:
 #include <string>
 
 int main () {
+    std::cout << "\n+----------------------------------------------------------------+\n";
+    std::cout << "|                  WELCOME TO EXPENSE SPLITTER                   |\n";
+    std::cout << "+----------------------------------------------------------------+\n";
+
     // Number of persons for splitting.
     int persons;
     std::cout << "Enter number of persons for splitting : ";
@@ -53,7 +57,11 @@ int main () {
         std::cin.ignore();
     }
 
-    std::cout << "\nTotal Amount : "<<totalAmount<<" Rupees\t";
+    std::cout << "\n+--------------------------------------------------------------+\n";
+    std::cout << "|                    EXPENSE SPLITS PER PERSON                 |\n";
+    std::cout << "+--------------------------------------------------------------+\n";
+
+    std::cout << "Total Amount : "<<totalAmount<<" Rupees\t\t|\t";
 
     float perPerson;
     // Per-Person wise calculation.
@@ -61,12 +69,16 @@ int main () {
     std::cout << "Per person : "<<perPerson<<" Rupees\n";
 
     // Each person to pay or get back the amount.
+    std::cout << "Person to pay or get back amount details: \n";
     for (int i = 0; i < persons; i++) {
-        std::cout << personName[i];
+        float toPay = perPerson - personAmount[i];
+        float toGet = std::abs(toPay);
+
+        std::cout << "\t" <<i+1 <<") "<<personName[i];
         if (personAmount[i] < perPerson) {
-            std::cout << " to pay " << perPerson - personAmount[i]<<" Rupees\n";
+            std::cout << " to pay " << toPay <<" Rupees\n";
         }else {
-            std::cout << " to get " << personAmount[i] - perPerson<<" Rupees\n";
+            std::cout << " to get " << toGet <<" Rupees\n";
         }
     }
 
