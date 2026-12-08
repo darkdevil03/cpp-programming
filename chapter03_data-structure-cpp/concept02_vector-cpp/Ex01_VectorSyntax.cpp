@@ -1,9 +1,7 @@
 #include <iostream>
-#include <vector>
-using namespace std;
+#include <vector>   // The vector library
 
 int main() {
-
     /*
      Vectors: Dynamic Size
         For operations that require adding and removing array elements, C++ provides vectors, which are resizable arrays.
@@ -12,15 +10,15 @@ int main() {
      */
 
     // A vector with 3 elements
-    vector<string> cars = {"Tata", "Ford", "Audi"};
+    std::vector<std::string> cars = {"Tata", "Ford", "Audi"};
 
     // Adding another element to the vector
     cars.emplace_back("Tesla");
 
     // Printing
     for (const auto & car: cars) { // const auto & or string type
-        cout << car << "\t";
+        std::cout << car << "\t";
     }
 
-    return 0;
+    return EXIT_SUCCESS;
 }
