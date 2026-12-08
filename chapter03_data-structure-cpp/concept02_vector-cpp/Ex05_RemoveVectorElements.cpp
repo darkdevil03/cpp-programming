@@ -2,12 +2,6 @@
 #include <vector>
 
 int main() {
-    /*
-     *  To remove an element from the vector,
-     *  you can use the .pop_back() function,
-     *  which removes an element from the end of the vector
-     */
-
     // Create a vector called cars that will store strings
     std::vector<std::string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
 
@@ -15,12 +9,10 @@ int main() {
     for (std::string car : cars) {
         std::cout << car << "\t";
     }
-
     /*
-     * Note: Elements are usually only added and
-     *       removed from the end of the vector.
-     *       If you need to add or remove elements from both ends,
-     *       it is often better to use a deque instead of a vector.
+     *  To remove an element from the vector,
+     *  you can use the .pop_back() function,
+     *  which removes an element from the end of the vector
      */
     cars.pop_back();
 
@@ -32,3 +24,10 @@ int main() {
 
     return EXIT_SUCCESS;
 }
+
+/*
+ * Note: Elements are usually only added and
+ *       removed from the end of the vector.
+ *       If you need to add or remove elements from both ends,
+ *       it is often better to use a deque instead of a vector.
+ */
