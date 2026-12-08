@@ -10,13 +10,10 @@ int main() {
      */
 
     // A vector with 3 elements
-    std::vector<std::string> cars = {"Tata", "Ford", "Audi"};
+    std::vector<std::string> cars = {"Tata", "Ford", "Audi", "Tesla"};
 
-    // Adding another element to the vector
-    cars.emplace_back("Tesla");
-
-    // Printing
-    for (const auto & car: cars) { // const auto & or string type
+    // Printing vector list
+    for (std::string car: cars) {
         std::cout << car << "\t";
     }
 
