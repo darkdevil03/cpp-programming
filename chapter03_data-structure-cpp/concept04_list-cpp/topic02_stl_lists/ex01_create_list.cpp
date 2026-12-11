@@ -25,7 +25,6 @@ int main() {
         std::cout << fruit << "\t";
     }
 
-
     return EXIT_SUCCESS;
 }
 
