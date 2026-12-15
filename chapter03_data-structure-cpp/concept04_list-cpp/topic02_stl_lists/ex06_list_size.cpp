@@ -7,7 +7,7 @@ int main() {
     // Create a list called cars that will store strings
     std::list<std::string> fruits_list = {"Apple", "Banana", "Mango", "Grapes"};
 
-    std::cout << "\n Elements in list : ";
+    std::cout << "\nElements in list : ";
     for(auto& fruit : fruits_list){
         std::cout << fruit << "\t";
     }
