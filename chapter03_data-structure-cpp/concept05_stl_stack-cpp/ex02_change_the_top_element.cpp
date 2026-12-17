@@ -18,7 +18,7 @@ int main() {
     // of the top element like below statement.
     fruits.top() = "Pineapple"; // Change the value of the top element
 
-    std::cout << "After changing top value, the top element is : " << fruits.top() << std::endl;
+    std::cout << "After changing top value, the changed top element is : " << fruits.top() << std::endl;
 
     return EXIT_SUCCESS;
 }
