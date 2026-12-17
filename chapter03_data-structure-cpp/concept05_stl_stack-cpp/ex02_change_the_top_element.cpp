@@ -14,8 +14,9 @@ int main() {
 
     std::cout << "Before changing top value, the top element is : " << fruits.top() << std::endl;
 
-    // Change the value of the top element
-    fruits.top() = "Pineapple";
+    // You can also use the .top function to change the value
+    // of the top element like below statement.
+    fruits.top() = "Pineapple"; // Change the value of the top element
 
     std::cout << "After changing top value, the top element is : " << fruits.top() << std::endl;
 
