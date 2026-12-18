@@ -19,6 +19,13 @@ int main() {
      *   the element at the top of the stack.
      */
 
+    /*
+     * To create a stack:
+     *    use the stack keyword, and specify the type of values
+     *    it should store within angle brackets <> and then the name of the stack,
+     *    like: stack<type> stackName. Refer line in this code.
+     */
+
     // Create a stack of strings called fruits
     std::stack<std::string> fruits;
 
@@ -30,10 +37,13 @@ int main() {
      *   stack<string> fruits = {"Apple", "Banana", "Grapes", "Mango"};
      */
 
-    /*  Add Elements :
-     *      To add elements to the stack, use the .push() function,
-     *      after declaring the stack
+    /*
+     *  To add elements to the stack:
+     *     use the .push() function,
+     *     after declaring the stack
      */
+
+    // Adding/Pushing elements to stack
     fruits.push("Apple");
     fruits.push("Banana");
     fruits.push("Mango");
@@ -55,6 +65,7 @@ int main() {
      *      which is done using the .top() function
      */
 
+    // Accessing the elements in stack named as fruits
     std::cout << fruits.top() << std::endl;
 
     return EXIT_SUCCESS;
