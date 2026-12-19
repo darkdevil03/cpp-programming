@@ -18,6 +18,10 @@ int main() {
     // Access the back element (last and newest)
     std::cout << "      Last element in queue : " << fruits_queue.back() << std::endl;
 
+    /*
+     *  You can also use .front and .back to change the value of the front and back elements.
+     */
+
     // Change the value of the front element
     fruits_queue.front() = "Blueberry";
 
