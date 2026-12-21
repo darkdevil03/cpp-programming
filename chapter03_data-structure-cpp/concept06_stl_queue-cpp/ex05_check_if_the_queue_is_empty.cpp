@@ -2,6 +2,13 @@
 #include <iostream>
 
 int main() {
+
+    /*
+     *  Use the .empty() function to find out if the queue is empty or not.
+     *  The .empty() function returns 1 (true) if the queue is empty
+     *  and 0 (false) otherwise.
+     */
+
     // Create a queue of strings called fruits_queue (non-empty)
     std::queue<std::string> fruits_queue;
 
