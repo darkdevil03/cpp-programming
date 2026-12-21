@@ -25,7 +25,7 @@ int main() {
     // Empty case
     if (cars.empty() == 1) {  // cars.empty() outputs '1' (The stack is empty)
         std::cout << "[CARS] \n     |---> Stack is empty.\n"
-                     "     |---> Be careful don't pop or top, before these push elements to it !!" << std::endl;
+                     "     |---> Be careful don't pop or top. Before that, push some elements to it !!" << std::endl;
     }else {
         std::cout << "[CARS] Stack isn't empty." << std::endl;
     }
@@ -36,7 +36,7 @@ int main() {
         std::cout << "[FRUITS] \n     |---> Stack isn't empty." << std::endl;
     }else {
         std::cout << "[FRUITS] \n     |---> Stack is empty.\n"
-                     "     |---> Be careful don't pop or top, before these push elements to it !!" << std::endl;
+                     "     |---> Be careful don't pop or top. Before that, push some elements to it !!" << std::endl;
     }
     std::cout << "     |---> Fruits stack size : " << fruits.size() << std::endl;
 
