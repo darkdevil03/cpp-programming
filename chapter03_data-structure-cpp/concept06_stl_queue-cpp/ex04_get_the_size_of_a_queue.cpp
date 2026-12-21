@@ -11,6 +11,7 @@ int main() {
     fruits_queue.push("Mango");
     fruits_queue.push("Grapes");
 
+    // To find out how many elements there are in a queue, use the .size() function
     std::cout << "Getting the size of a queue: " << fruits_queue.size() << std::endl;
 
     return EXIT_SUCCESS;
