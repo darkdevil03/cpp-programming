@@ -28,7 +28,7 @@ int main() {
      *    like: queue<type> queueName.
      */
 
-    // Create a queue of strings called cars
+    // Create a queue of strings called fruits_queue
     std::queue<std::string> fruits_queue;
 
      /*

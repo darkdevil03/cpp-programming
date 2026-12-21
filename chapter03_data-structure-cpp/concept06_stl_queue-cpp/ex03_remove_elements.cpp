@@ -9,7 +9,7 @@ int main() {
      *  (the first and oldest element that was added to the queue
      */
 
-    // Create a queue of strings called cars
+    // Create a queue of strings called fruits_queue
     std::queue<std::string> fruits_queue;
 
     // Adding/Pushing elements to queue
