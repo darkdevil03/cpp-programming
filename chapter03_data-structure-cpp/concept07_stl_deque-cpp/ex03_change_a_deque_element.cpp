@@ -6,31 +6,36 @@
 int main() {
 
     // Create a deque called fruits_deque that will store strings
-    std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes"};
+    std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
 
-    std::cout << "Changed index-1 element using [] : " << "\n";
+    // Before changes
+    std::cout << "Before changes deque : " << "\n\t";
+    for (auto& fruit : fruits_deque) {
+        std::cout << fruit << "\t";
+    }
+
+    // Change the value of the first element using .front()
+    std::cout << "\n\nChanged first-element using .front() : " <<  "\n";
+    fruits_deque.front() = "BlueBerry";
+
+    // Change the value of the first element using [] with index
+    std::cout << "Changed index-1 element using []  " << "\n";
     fruits_deque[1] = "PineApple";
 
 
+    // Change the value of the second element using .at() with index
+    std::cout << "Changed index-1 element using .at()  " << "\n";
+    fruits_deque.at(2) = "Black Grapes";
 
+    // Change the value of the last element using .back()
+    std::cout << "Changed index-1 element using [] " <<  "\n\n";
+    fruits_deque.back() = "BlueBerry";
 
-    // Get the first element
-    std::cout << "Access first-element by .front() : " << fruits_deque.front() << "\n";
-
-
-    // Get the third element
-    std::cout << "Access index-2 element by .at() : " << fruits_deque.at(2) << "\n";
-
-    // Get the last element
-    std::cout << "Access last-element by .back() : " << fruits_deque.back() << "\n";
-
-    /*
-     *  Note: The .at() function is often preferred over square brackets []
-     *        because it throws an error message if the element is out of range.
-     */
-
-    //std::cout << "Access the out of bound using .at() : " << fruits_deque.at(5) << std::endl;
-    std::cout << "Access the out of bound using [] : " << fruits_deque[5] << std::endl;
+    // After changes
+    std::cout << "After changes deque : " << "\n\t";
+    for (auto& fruit : fruits_deque) {
+        std::cout << fruit << "\t";
+    }
 
     return EXIT_SUCCESS;
 }
