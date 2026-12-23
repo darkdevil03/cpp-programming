@@ -5,6 +5,13 @@
 
 int main() {
 
+    /*
+     *  To change the value of a specific element, you can refer to the index number with [].
+     *  However, it is safer to use the .at() function.
+     *  For first element change you can use .front().
+     *  For last element change you can use .back().
+     */
+
     // Create a deque called fruits_deque that will store strings
     std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
 
