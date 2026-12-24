@@ -4,6 +4,11 @@
 #include <string>
 
 int main() {
+    /*
+     *  To add elements to a deque, you can use .push_front() to
+     *  insert an element at the beginning of the deque and
+     *  .push_back() to add an element at the end
+     */
 
     // Create a deque called fruits_deque that will store strings
     std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
