@@ -5,6 +5,8 @@
 
 int main() {
 
+    // To find out how many elements a deque has, use the .size() function.
+
     // Create a deque called fruits_deque that will store strings
     std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
 
