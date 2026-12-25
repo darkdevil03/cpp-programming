@@ -12,6 +12,8 @@ int main() {
         std::cout << fruits_deque.at(i) << "\t";
     }
 
+    // You can also use a for-each loop (introduced in C++ version 11 (2011), which is cleaner and more readable.
+
     std::deque<std::string> cars_deque = {"Volvo", "BMW", "Ford", "Mazda"};
     std::cout << "\n2) DEQUE TYPE CARS USING FOR-EACH LOOP \n\t";
     for (std::string& car : cars_deque) {
@@ -24,5 +26,5 @@ int main() {
 }
 
 /*
- * Note: It is also possible to loop through lists with an iterator.
+ * Note: It is also possible to loop through deque with an iterator.
  */
