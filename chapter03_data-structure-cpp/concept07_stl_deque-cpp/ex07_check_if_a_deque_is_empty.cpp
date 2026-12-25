@@ -4,6 +4,12 @@
 
 int main() {
 
+    /*
+     *  Use the .empty() function to find out if a deque is empty or not.
+     *  The .empty() function returns 1 (true) if the deque is empty
+     *  and 0 (false) otherwise.
+     */
+
     // Create a queue of strings called fruits_deque (non-empty)
     std::deque<std::string> fruits_deque =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
 
