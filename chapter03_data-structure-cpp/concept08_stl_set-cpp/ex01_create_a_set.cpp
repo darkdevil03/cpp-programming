@@ -5,11 +5,28 @@
 
 int main() {
 
+    /*
+     *  A set stores unique elements where they:
+     *     Are sorted automatically in ascending order.
+     *     Are unique, meaning equal or duplicate values are ignored.
+     *     Can be added or removed, but the value of
+     *     an existing element cannot be changed.
+     *     Cannot be accessed by index numbers,
+     *     because the order is based on sorting and not indexing.
+     */
+
+    // To create a set, use the set keyword, and specify the type of values
+    // it should store within angle brackets <> and then the name of the set,
+    // like: set<type> setName
+
+    std::set<std::string> fruits_set;
+
     // Create a set called fruits_set that will store strings
-    std::set<std::string> fruits_set =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
+    fruits_set =  {"Apple", "Banana", "Mango", "Grapes","Cherry", "Papaya"};
 
     // Print set elements
-    for (auto fruit : fruits_set) {
+    std::cout << "Fruits set created successfully : " << std::endl << "\t";
+    for (auto& fruit : fruits_set) {
         std::cout << fruit << "\t";
     }
 
