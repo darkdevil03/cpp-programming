@@ -22,7 +22,8 @@ int main() {
     std::set<std::string> fruits_set;
 
     // Create a set called fruits_set that will store strings
-    fruits_set =  {"Mango", "Grapes","Cherry", "Papaya", "Apple", "Banana"};
+    // with duplicate (Apple) and case sensitive (Apple , apple)
+    fruits_set =  {"Mango", "Grapes","Apple", "apple", "Cherry", "Papaya", "Apple", "Banana"};
 
     // Print set elements
     std::cout << "Fruits set created successfully : " << std::endl << "\t";
@@ -36,7 +37,7 @@ int main() {
 /*
  *  Expected Output:
  *      Fruits set created successfully :
- *       Apple   Banana  Cherry  Grapes  Mango   Papaya
+ *       Apple   Banana  Cherry  Grapes  Mango   Papaya    apple
  *
  *  As you can see from the result above, the elements in the set are sorted automatically.
  *  In this case, alphabetically, as we are working with strings.
