@@ -27,7 +27,7 @@ int main() {
 
     // Print set elements
     std::cout << "Fruits set created successfully : " << std::endl << "\t";
-    for (auto& fruit : fruits_set) {
+    for (const std::string& fruit : fruits_set) {
         std::cout << fruit << "\t";
     }
 
@@ -35,10 +35,34 @@ int main() {
 }
 
 /*
- *  Expected Output:
- *      Fruits set created successfully :
- *       Apple   Banana  Cherry  Grapes  Mango   Papaya    apple
+ *  1. Expected Output:
+ *          Fruits set created successfully :
+ *              Apple   Banana  Cherry  Grapes  Mango   Papaya    apple
  *
- *  As you can see from the result above, the elements in the set are sorted automatically.
- *  In this case, alphabetically, as we are working with strings.
+ *      As you can see from the result above, the elements in the set are sorted automatically.
+ *      In this case, alphabetically, as we are working with strings.
+ *
+ *
+ *  std::set` keeps its elements sorted and unique.
+ *  If you changed an element while it was inside the set,
+ *  its position might become wrong or it could duplicate another element,
+ *  so C++ does not let you modify set elements through an iterator.
+ *  That means the loop's element is treated as 'const std::string&',
+ *  even though `fruits_set` itself is not declared `const`. This fails:
+
+```
+for (std::string& fruit : fruits_set) { // Error: asks for a modifiable reference
+    std::cout << fruit << "\t";
+}
+```
+
+Use a const reference instead:
+
+```
+for (const std::string& fruit : fruits_set) {
+    std::cout << fruit << "\t";
+}
+```
+
+This reads each string without copying it. You could also use `auto` by value, but that makes a copy of each element. To change a value in a set, remove the old value and insert the changed one.
  */
