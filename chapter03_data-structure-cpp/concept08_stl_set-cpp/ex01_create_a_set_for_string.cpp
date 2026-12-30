@@ -49,20 +49,13 @@ int main() {
  *  so C++ does not let you modify set elements through an iterator.
  *  That means the loop's element is treated as 'const std::string&',
  *  even though `fruits_set` itself is not declared `const`. This fails:
-
-```
-for (std::string& fruit : fruits_set) { // Error: asks for a modifiable reference
-    std::cout << fruit << "\t";
-}
-```
-
-Use a const reference instead:
-
-```
-for (const std::string& fruit : fruits_set) {
-    std::cout << fruit << "\t";
-}
-```
-
-This reads each string without copying it. You could also use `auto` by value, but that makes a copy of each element. To change a value in a set, remove the old value and insert the changed one.
+ *      for (std::string& fruit : fruits_set) { // Error: asks for a modifiable reference
+ *          std::cout << fruit << "\t";
+ *      }
+ *
+ *  Use a const reference instead:
+ *      for (const std::string& fruit : fruits_set) {
+ *          std::cout << fruit << "\t";
+ *      }
+ * This reads each string without copying it. You could also use `auto` by value, but that makes a copy of each element. To change a value in a set, remove the old value and insert the changed one.
  */
