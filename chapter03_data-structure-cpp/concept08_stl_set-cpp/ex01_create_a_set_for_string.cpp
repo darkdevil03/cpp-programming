@@ -43,6 +43,7 @@ int main() {
  *      In this case, alphabetically, as we are working with strings.
  *
  *
+ * 2.
  *  std::set` keeps its elements sorted and unique.
  *  If you changed an element while it was inside the set,
  *  its position might become wrong or it could duplicate another element,
@@ -57,5 +58,8 @@ int main() {
  *      for (const std::string& fruit : fruits_set) {
  *          std::cout << fruit << "\t";
  *      }
- * This reads each string without copying it. You could also use `auto` by value, but that makes a copy of each element. To change a value in a set, remove the old value and insert the changed one.
+ * This reads each string without copying it. You could also use `auto` by value,
+ * but that makes a copy of each element. To change a value in a set,
+ * remove the old value and insert the changed one.
+ *
  */
